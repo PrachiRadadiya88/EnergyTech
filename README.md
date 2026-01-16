@@ -1,6 +1,6 @@
-# arXiv Energy Tech Scout
+# arXiv Energy Tech Research Summary
 
-A robust Python tool designed to scout for recent innovations in the "Energy Tech" domain. It automates the process of fetching research papers from the arXiv API and leveraging Large Language Models (LLMs) to generate concise, insight-driven summaries.
+A robust Python tool designed to scout for recent innovations in the "Energy Tech Research Summary" domain. It automates the process of fetching research papers from the arXiv API and leveraging Large Language Models (LLMs) to generate concise, insight-driven summaries.
 
 ## 🌟 Key Features
 
@@ -65,8 +65,8 @@ You can override the default search query to find papers on specific topics. The
 # Example: Search for "Solid State Batteries"
 python scout.py --query 'all:"solid state battery"' --limit 5
 
-# Example: Search for "Quantum Computing"
-python scout.py --query 'all:"quantum computing"' --output quantum_report.md
+# Example: Search for "Cloud Computing"
+python scout.py --query 'all:"cloud computing"' --output cloud_report.md
 ```
 
 ## 📂 Project Structure
